@@ -1,0 +1,7 @@
+{
+  "name": "Copy of AliGenie Market",
+  "description": "A mobile-first e-commerce experience inspired by AliExpress, featuring AI-powered search and product insights.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
